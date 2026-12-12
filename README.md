@@ -15,7 +15,7 @@ I'm currently learning HTML, CSS, and JavaScript and building my first projects.
 My live portfolio will be here soon: Coming soon...
 
 ### Connect With Me
-- LinkedIn: ()
+- LinkedIn: (www.linkedin.com/in/dalavion-thornton-bb01a1456)
 - Email: (【dlovelady12@outlook.com】)
 
 Currently building my portfolio. Stay tuned!
