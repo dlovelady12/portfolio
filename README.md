@@ -1,21 +1,22 @@
-# Hi, I'm DAlavion Thornton 👋
+# DAlavion Thornton, PhD
 
-Aspiring Web Developer.
+Senior Software Engineer • AI Evaluation Expert
 
-I'm currently learning HTML, CSS, and JavaScript and building my first projects.
+PhD Computer Science / Artificial Intelligence (Rutgers, 3.9 GPA) specialising in Rust, code debugging, mathematics and physics.
 
-### What I'm Learning
-- HTML
-- CSS
-- JavaScript
-- Git & 【entity-GitHub¦canonical_name=GitHub】
-- Vercel
+### Core Skills
+- Languages: Rust, Python, TypeScript, JavaScript
+- AI Evaluation: Prompt Design, Rubrics, Step-by-Step Grading, Benchmarks
+- Maths & Physics: Calculus, Linear Algebra, Probability, Statistics, Proof, Mechanics, N-Body Simulation
+- Engineering: Debugging, Code Review, Testing, Next.js, Tailwind CSS
+- ML: Machine Learning, NLP, TensorFlow, Predictive Modelling
 
-### My Portfolio
-My live portfolio will be here soon: Coming soon...
+### Projects
+- **PhysRust Lab** - Physics + Maths Simulator in Rust - physrust-lab.vercel.app
+- **MathProof AI** - Step-by-Step Maths Evaluation - mathproof-ai.vercel.app
+- **DebugLab Rust** - Code Debugging Trainer - debuglab-rust.vercel.app
 
-### Connect With Me
-- LinkedIn: (www.linkedin.com/in/dalavion-thornton-bb01a1456)
-- Email: (【dlovelady12@outlook.com】)
-
-Currently building my portfolio. Stay tuned!
+### Links
+- Portfolio: natashia-portfolio.vercel.app
+- LinkedIn: linkedin.com/in/natalia-medley-968b85455
+- 【entity-GitHub¦canonical_name=GitHub】: 【entity-github¦canonical_name=GitHub】.com/dlovelady12
