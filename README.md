@@ -15,7 +15,7 @@ I'm currently learning HTML, CSS, and JavaScript and building my first projects.
 My live portfolio will be here soon: Coming soon...
 
 ### Connect With Me
-- LinkedIn: (paste your LinkedIn link here after you create it)
-- Email: (your 【entity-Outlook¦canonical_name=Outlook】 email)
+- LinkedIn: ()
+- Email: (【dlovelady12@outlook.com】)
 
 Currently building my portfolio. Stay tuned!
